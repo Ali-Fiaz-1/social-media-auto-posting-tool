@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+run.log
+*.zip
+public_html/
+.env
+credentials.json
